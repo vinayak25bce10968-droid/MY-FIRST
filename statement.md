@@ -1,5 +1,4 @@
 Project Statement: Simple To-Do List
-Problem Statement
 Relying on memory or scattered scraps of paper to manage daily responsibilities is unreliable and often leads to forgotten tasks. Complex project management software can be overwhelming for simple personal use. There is a need for a straightforward, distraction-free digital tool that allows users to quickly list, view, and eliminate tasks to improve daily productivity and organization.
 
 Scope of the Project
